@@ -4,7 +4,7 @@
       "id": "checksum",
       "label": "SHA-256",
       "description": "Calculate a checksum for one file.",
-      "sha256": "56370e8fcc0f63a1eaae2e898179b5082f0bbd8eff982b26075ec113c9f637ed"
+      "sha256": "50f82dd46533b6d28eb5907a19e35bad714afd7954d907ace05d3baed487973e"
     },
     {
       "id": "selection-size",
