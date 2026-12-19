@@ -19,6 +19,14 @@ The action uses `cryptsetup tcryptDump --veracrypt` and sends the password once 
 
 ## SMB · Connect / Check
 
+Install or update **SMB** in **Settings → Plugins** and choose **Configure** on the installed card. Enter a server name or IP without a scheme, the SMB port (default 445), share name, username and optional domain. A share named Books on a NAS at nas.example.com uses separate values `nas.example.com` and `Books`. Custom ports and fnOS are supported.
+
+**Save profile** works offline. Each administrator has one saved profile. **Forget** deletes it. Enter the password and choose **Connect and browse** to test access and list folders read-only. Only connect to trusted hosts over trusted networks. Use HTTPS for NextExplorer. The server runs rclone with a temporary process environment, so trusted local administrators can inspect credentials during execution. The password is never saved in the profile. Disconnect or close the dialog to clear it. The dialog closes after five idle minutes.
+
+This panel requires a NextExplorer release with plugin settings support and rclone with the SMB backend. Docker and Nix builds with that panel include rclone. On Debian install rclone or set RCLONE_BIN to an absolute executable path. The NAS has to be reachable from the server. No privilege or OS mount is required to browse.
+
+### Optional Linux automount menu
+
 On a Linux server, configure one host SMB mount per top-level volume. For example, use this systemd automount entry in `/etc/fstab`. Replace the server, share, UID and GID with the values for your installation. Create the empty mount point under the configured volume root. Keep it root-owned and non-writable when offline.
 
 ```text

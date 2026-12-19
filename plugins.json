@@ -21,8 +21,8 @@
     {
       "id": "smb",
       "label": "SMB · Connect / Check",
-      "description": "Connect to a host-configured Linux SMB automount and verify folder access. Requires SMB_VOLUMES and a host mount.",
-      "sha256": "be1a28682b4876d930f81de800475aa2d48e65eac7fafc48c01395a9ab6a78e0"
+      "description": "Configure a remote SMB share, test credentials and browse folders with rclone. Also supports Linux automounts. 连接飞牛等远程 SMB 共享，支持自定义端口和目录浏览。",
+      "sha256": "e700a99f318cce02a49139c77f305f6c3a8a98df526a979e6a68870dfef524af"
     }
   ]
 }
